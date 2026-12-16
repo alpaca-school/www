@@ -122,7 +122,7 @@
             name: "ガンジュー", color: "green", emoji: "😴", img: "../img/characters/ganjuu.png",
             guess: 9,
             line: "えっと…1そうにフギバンが9人だから…9人、だと思います…",
-            gag: "（ガンジュー、指を折りながら本気のいびき→知念おじぃさんに肩を叩かれてハッと飛び起きる）"
+            gag: "（ガンジュー、指を折りながら本気のいびき→長嶺おじぃさんに肩を叩かれてハッと飛び起きる）"
           },
           kaa: {
             name: "カーギー", color: "purple", emoji: "💁‍♀️", img: "../img/characters/carggy.png",
@@ -135,7 +135,7 @@
 
         // 4メンター（おじぃさん・おばぁさん）
         const MENTORS = {
-          chinen: { name: "知念おじぃさん", color: "amber", emoji: "🧓" },
+          chinen: { name: "長嶺おじぃさん", color: "amber", emoji: "🧓" },
           tokue: { name: "仲程のヨシおばぁさん", color: "rose", emoji: "👵" },
           rikiya: { name: "力也おじぃさん", color: "teal", emoji: "🧓" },
           misaki: { name: "美咲おばぁさん", color: "indigo", emoji: "👵" }
@@ -314,7 +314,7 @@
               {!guess && <p className="text-center text-sm text-sky-500">↑ どれか1つを選ぶと、次に進めるよ</p>}
               {guess && guess !== "none" && (
                 <div className="bg-gray-100 rounded-lg p-4 text-sm text-gray-600 text-center">
-                  <p>みんな焦っていて、バラバラの数字を言っている…。知念おじぃさんに聞いてみよう。</p>
+                  <p>みんな焦っていて、バラバラの数字を言っている…。長嶺おじぃさんに聞いてみよう。</p>
                 </div>
               )}
               {guess === "none" && (
@@ -331,7 +331,7 @@
               <div className="space-y-6">
                 <div className="text-center">
                   <div className="text-5xl mb-4">🧓</div>
-                  <h2 className="text-xl font-bold text-amber-600">知念おじぃさんが教えてくれた</h2>
+                  <h2 className="text-xl font-bold text-amber-600">長嶺おじぃさんが教えてくれた</h2>
                 </div>
                 {guessedAlpaca && (
                   <div className="rounded-lg p-3 text-center bg-gray-100 text-sm text-gray-600">
@@ -361,7 +361,7 @@
                 <div className="text-center">
                   <div className="text-5xl mb-4">🗣️</div>
                   <h2 className="text-2xl font-bold text-green-600">教え返してみよう</h2>
-                  <p className="text-gray-600 text-sm mt-1">知念おじぃさんに教わった考え方を、{target.name}に教えてあげよう。</p>
+                  <p className="text-gray-600 text-sm mt-1">長嶺おじぃさんに教わった考え方を、{target.name}に教えてあげよう。</p>
                 </div>
                 <div className="bg-green-50 border-2 border-green-200 rounded-lg p-4 space-y-1 text-sm text-gray-700">
                   <p>1そうの人数：フギバン9人＋ウフバーリー15人＝<strong>24人</strong></p>
@@ -442,7 +442,7 @@
                 <h2 className="text-2xl font-bold text-teal-600">ふりかえり</h2>
               </div>
               <div className="bg-teal-50 rounded-lg p-6">
-                <p className="font-medium text-teal-800 mb-3">✏️ 知念おじぃさんのやり方、自分でも使えそうだと思った？</p>
+                <p className="font-medium text-teal-800 mb-3">✏️ 長嶺おじぃさんのやり方、自分でも使えそうだと思った？</p>
                 <div className="flex flex-wrap gap-2">
                   {["はい", "いいえ", "わからない"].map((opt) => (
                     <button
@@ -485,7 +485,7 @@
                   <li><strong>算数（3〜4年）</strong>：かけ算の複数段階、表と整理、不要な情報を見分ける力</li>
                   <li><strong>社会（3〜4年）</strong>：地域行事</li>
                 </ul>
-                <p className="text-xs text-gray-500 mt-2">※ この教材は「塩屋湾ウンガミ」シリーズ ep1（論理・数学編）です。大宜味村塩屋湾で行われる国指定重要無形民俗文化財「塩屋湾のウンガミ（海神祭）」を題材に、知念おじぃさんが数の考え方を教える回でした。</p>
+                <p className="text-xs text-gray-500 mt-2">※ この教材は「塩屋湾ウンガミ」シリーズ ep1（論理・数学編）です。大宜味村塩屋湾で行われる国指定重要無形民俗文化財「塩屋湾のウンガミ（海神祭）」を題材に、長嶺おじぃさんが数の考え方を教える回でした。</p>
                 <p className="text-xs text-gray-500 mt-1">※ 御願バーリーの艘数・乗員数（フギバン9人・ウフバーリー15人等）は教材用の架空設定です。実際の御願バーリー船は塩屋・田港・屋古で計6艘、フギバン（若手）約20人・ウフバーリー（ベテラン）約40人という記録もありますが、年によって変わる可能性があるため、本教材では計算しやすい架空の数字を採用しています。</p>
                 <p className="text-xs text-gray-500 mt-1">※ 4アルパカ（ハーリー・サラバンジ・ガンジュー・カーギー）は「困りごとを持ち込む役」として登場します。3人の予想はランダムに選ばれ、いずれも不正解です。会話文・ギャグ演出は教材オリジナルの創作です。</p>
               </div>
@@ -558,7 +558,7 @@
                 </p>
               </div>
               <div className="mb-4">
-                <p className="font-bold text-sm mb-1">2. 知念おじぃさんに教わって、実際に確かめた答え</p>
+                <p className="font-bold text-sm mb-1">2. 長嶺おじぃさんに教わって、実際に確かめた答え</p>
                 <p className="text-sm border border-gray-400 rounded p-2 min-h-[2.5rem]">合計72人（1そう24人×2そう×3地区）。</p>
               </div>
               <div className="mb-4">

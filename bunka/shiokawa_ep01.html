@@ -124,7 +124,7 @@
             name: "ガンジュー", color: "green", emoji: "😴", img: "../img/characters/ganjuu.png",
             guess: "26%",
             line: "えっと…水温が26度って書いてあったから…26%、だと思います…",
-            gag: "（ガンジュー、立ったまま本気のいびき→知念おじぃさんに肩を叩かれてハッと飛び起きる）"
+            gag: "（ガンジュー、立ったまま本気のいびき→長嶺おじぃさんに肩を叩かれてハッと飛び起きる）"
           },
           kaa: {
             name: "カーギー", color: "purple", emoji: "💁‍♀️", img: "../img/characters/carggy.png",
@@ -137,7 +137,7 @@
 
         // 4メンター（おじぃさん・おばぁさん）。多重知能8分類を2つずつ担当する「知能の窓」シリーズの案内役
         const MENTORS = {
-          chinen: { name: "知念おじぃさん", role: "智（論理・言語）", color: "amber", emoji: "🧓" },
+          chinen: { name: "長嶺おじぃさん", role: "智（論理・言語）", color: "amber", emoji: "🧓" },
           tokue: { name: "仲程のヨシおばぁさん", role: "徳（対人・内省）", color: "rose", emoji: "👵" },
           rikiya: { name: "力也おじぃさん", role: "体（音楽・運動）", color: "teal", emoji: "🧓" },
           misaki: { name: "マタグワァのシズおばぁさん", role: "感（視覚空間・博物学）", color: "indigo", emoji: "👵" }
@@ -316,7 +316,7 @@
             <div className="space-y-6">
               <div className="text-center">
                 <div className="text-5xl mb-4">🧓</div>
-                <h2 className="text-xl font-bold text-amber-600">知念おじぃさんが教えてくれた</h2>
+                <h2 className="text-xl font-bold text-amber-600">長嶺おじぃさんが教えてくれた</h2>
               </div>
               <div className={`rounded-lg p-4 space-y-2 ${COLOR_MAP.amber.bg}`}>
                 <div className="flex items-center gap-3 mb-1">
@@ -392,7 +392,7 @@
                 <h2 className="text-2xl font-bold text-teal-600">ふりかえり</h2>
               </div>
               <div className="bg-teal-50 rounded-lg p-6">
-                <p className="font-medium text-teal-800 mb-3">✏️ 知念おじぃさんのやり方、自分でも使えそうだと思った？</p>
+                <p className="font-medium text-teal-800 mb-3">✏️ 長嶺おじぃさんのやり方、自分でも使えそうだと思った？</p>
                 <div className="flex flex-wrap gap-2">
                   {["はい", "いいえ", "わからない"].map((opt) => (
                     <button
@@ -431,7 +431,7 @@
               </div>
               <div className="bg-orange-50 rounded-lg p-4">
                 <p className="text-xs font-bold text-orange-700 mb-2">🧑‍🎓 児童生徒のみなさんへ</p>
-                <p className="text-sm text-gray-700">きょうは、海水と塩川サンプル役の水を比べて、割合・百分率・分数で「どのくらい塩からいか」を考えたね。知念おじぃさんが教えてくれた「まず何を割り算で比べるかを決めて、あとで100倍する」というやり方、今度パーセント表示を見たときにも使ってみよう。</p>
+                <p className="text-sm text-gray-700">きょうは、海水と塩川サンプル役の水を比べて、割合・百分率・分数で「どのくらい塩からいか」を考えたね。長嶺おじぃさんが教えてくれた「まず何を割り算で比べるかを決めて、あとで100倍する」というやり方、今度パーセント表示を見たときにも使ってみよう。</p>
               </div>
               <div className="bg-yellow-50 rounded-lg p-4">
                 <p className="text-xs font-bold text-yellow-800 mb-2">👪 保護者・支援者の方へ（学習指導要領との対応）</p>
@@ -439,7 +439,7 @@
                   <li><strong>算数（4〜6年）</strong>：割合・小数・分数の相互関係、百分率</li>
                   <li><strong>中学理科1年</strong>：水溶液・質量パーセント濃度への入口</li>
                 </ul>
-                <p className="text-xs text-gray-500 mt-2">※ この教材は「知能の窓」シリーズの塩川版 ep1です。紅芋・獅子舞・台風シリーズと同じ「8つの学びルート」の考え方に基づき、1つのテーマ（本部町・塩川）を8つの学びルート（論理・数学／言語／音楽／身体運動／博物学／視覚空間／内省／対人）から順番に描く構成です。今回は「論理・数学」の窓から、知念おじぃさんが割合の考え方を教える回でした。</p>
+                <p className="text-xs text-gray-500 mt-2">※ この教材は「知能の窓」シリーズの塩川版 ep1です。紅芋・獅子舞・台風シリーズと同じ「8つの学びルート」の考え方に基づき、1つのテーマ（本部町・塩川）を8つの学びルート（論理・数学／言語／音楽／身体運動／博物学／視覚空間／内省／対人）から順番に描く構成です。今回は「論理・数学」の窓から、長嶺おじぃさんが割合の考え方を教える回でした。</p>
                 <p className="text-xs text-gray-500 mt-1">※ 4アルパカ（ハーリー・サラバンジ・ガンジュー・カーギー）は、「困りごとを持ち込む役」として登場します。3人の予想はランダムに選ばれ、いずれも正解ではありません。「自分たちだけで焦って解こうとすると間違えやすい」「専門家（メンター）に教わって、順序立てて考えると解ける」という体験そのものが、この教材のねらいです。</p>
                 <p className="text-xs text-gray-500 mt-1">※ 海水35g・塩川サンプル役28gという数値は、この教材のための<strong>仮想実験データ</strong>です。実際の本部町・塩川で測定した値ではありません。実際の塩川は、国指定天然記念物（1972年5月15日指定）で、幅約2m・長さ約100mほどの「塩分をふくんだ水が流れる川」と説明されています（出典は下記）。塩分をふくむ理由は、流域が石灰岩地帯であることとの関連が考えられていますが、機構はまだよく分かっていません。断定せず「まだ分かっていないこと」として扱っています。</p>
                 <p className="text-xs text-gray-500 mt-1">※ 高校入試を意識する学年の入口：中学理科「質量パーセント濃度」→ このep1の仮想実験で基本概念をつかむ → お手持ちの良質な過去問・演習に戻る、という橋渡しとして使えます。アルパカすく〜るは大量演習サイトではなく、前知識と沖縄の地域文脈を渡す入口です。</p>
@@ -530,7 +530,7 @@
                 </p>
               </div>
               <div className="mb-4">
-                <p className="font-bold text-sm mb-1">2. 知念おじぃさんに教わって、実際に確かめた答え</p>
+                <p className="font-bold text-sm mb-1">2. 長嶺おじぃさんに教わって、実際に確かめた答え</p>
                 <p className="text-sm border border-gray-400 rounded p-2 min-h-[2.5rem]">80%（4分の5）。塩川サンプル役28g÷海水35g＝0.8＝80%。仮想実験の数値であり、実際の塩川の測定値ではない。</p>
               </div>
               <div className="mb-4">

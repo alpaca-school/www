@@ -121,7 +121,7 @@
           gan: {
             name: "ガンジュー", color: "green", emoji: "😴", img: "../img/characters/ganjuu.png",
             claim: "えっと…春にやる何かの行事、だったような…名前まではちょっと思い出せません…",
-            gag: "（ガンジュー、プリントを持ったまま本気のいびき→知念おじぃさんに肩を叩かれてハッと飛び起きる）"
+            gag: "（ガンジュー、プリントを持ったまま本気のいびき→長嶺おじぃさんに肩を叩かれてハッと飛び起きる）"
           },
           kaa: {
             name: "カーギー", color: "purple", emoji: "💁‍♀️", img: "../img/characters/carggy.png",
@@ -133,7 +133,7 @@
 
         // 4メンター（おじぃさん・おばぁさん）。多重知能8分類を2つずつ担当する「知能の窓」シリーズの案内役
         const MENTORS = {
-          chinen: { name: "知念おじぃさん", role: "智（論理・言語）", color: "amber", emoji: "🧓" },
+          chinen: { name: "長嶺おじぃさん", role: "智（論理・言語）", color: "amber", emoji: "🧓" },
           tokue: { name: "仲程のヨシおばぁさん", role: "徳（対人・内省）", color: "rose", emoji: "👵" },
           rikiya: { name: "力也おじぃさん", role: "体（音楽・運動）", color: "teal", emoji: "🧓" },
           shizu: { name: "マタグワァのシズおばぁさん", role: "感（視覚空間・博物学）", color: "indigo", emoji: "👵" }
@@ -366,7 +366,7 @@
             <div className="space-y-6">
               <div className="text-center">
                 <div className="text-5xl mb-4">🧓</div>
-                <h2 className="text-xl font-bold text-amber-600">知念おじぃさんが教えてくれた</h2>
+                <h2 className="text-xl font-bold text-amber-600">長嶺おじぃさんが教えてくれた</h2>
               </div>
               <div className={`rounded-lg p-4 space-y-2 ${COLOR_MAP.amber.bg}`}>
                 <div className="flex items-center gap-3 mb-1">
@@ -468,7 +468,7 @@
                 <h2 className="text-2xl font-bold text-teal-600">ふりかえり</h2>
               </div>
               <div className="bg-teal-50 rounded-lg p-6">
-                <p className="font-medium text-teal-800 mb-3">✏️ 知念おじぃさんの「資料で、いつ・どこで・誰が・何をするを確かめる」やり方、自分でも使えそうだと思った？</p>
+                <p className="font-medium text-teal-800 mb-3">✏️ 長嶺おじぃさんの「資料で、いつ・どこで・誰が・何をするを確かめる」やり方、自分でも使えそうだと思った？</p>
                 <div className="flex flex-wrap gap-2">
                   {["はい", "いいえ", "わからない"].map((opt) => (
                     <button
@@ -507,7 +507,7 @@
               </div>
               <div className="bg-orange-50 rounded-lg p-4">
                 <p className="text-xs font-bold text-orange-700 mb-2">🧑‍🎓 児童生徒のみなさんへ</p>
-                <p className="text-sm text-gray-700">きょうは、シーミーということばの意味を、資料で確かめながら考えたね。知念おじぃさんが教えてくれた「いつ・どこで・誰が・何をするを確かめる」やり方、知らないことばに出会ったときにまた使ってみよう。</p>
+                <p className="text-sm text-gray-700">きょうは、シーミーということばの意味を、資料で確かめながら考えたね。長嶺おじぃさんが教えてくれた「いつ・どこで・誰が・何をするを確かめる」やり方、知らないことばに出会ったときにまた使ってみよう。</p>
               </div>
               <div className="bg-yellow-50 rounded-lg p-4">
                 <p className="text-xs font-bold text-yellow-800 mb-2">👪 保護者・支援者の方へ（学習指導要領との対応）</p>
@@ -515,7 +515,7 @@
                   <li><strong>国語（3〜6年）</strong>：語彙を広げる力、資料を読み取って要約する力、地域のことばを尊重して受け止める力</li>
                   <li><strong>社会・総合的な学習の時間</strong>：地域文化・資料読解、年中行事の学習</li>
                 </ul>
-                <p className="text-xs text-gray-500 mt-2">※ この教材は「知能の窓」シリーズのシーミー版 ep2です。紅芋・獅子舞・台風・綱引き・ゴーヤーシリーズ等と同じ「8つの学びルート」の考え方に基づき、1つのテーマ（シーミー）を8つの学びルート（論理・数学／言語／音楽／身体運動／博物学／視覚空間／内省／対人）から順番に描く構成です。今回は「言語・語学」の窓から、知念おじぃさんがことばを資料で確かめる力を教える回でした。</p>
+                <p className="text-xs text-gray-500 mt-2">※ この教材は「知能の窓」シリーズのシーミー版 ep2です。紅芋・獅子舞・台風・綱引き・ゴーヤーシリーズ等と同じ「8つの学びルート」の考え方に基づき、1つのテーマ（シーミー）を8つの学びルート（論理・数学／言語／音楽／身体運動／博物学／視覚空間／内省／対人）から順番に描く構成です。今回は「言語・語学」の窓から、長嶺おじぃさんがことばを資料で確かめる力を教える回でした。</p>
                 <p className="text-xs text-gray-500 mt-1">※ 4アルパカ（ハーリー・サラバンジ・ガンジュー・カーギー）は、「困りごとを持ち込む役」として登場します。3人の説明はランダムに選ばれ、いずれも資料を確かめる前の思いつきです。「自分だけの思いつきで話すと不確かになりやすい」「資料で、いつ・どこで・誰が・何をするを確かめると、ことばの意味がはっきりする」という体験そのものが、この教材のねらいです。</p>
                 <p className="text-xs text-gray-500 mt-1">※ シーミー（清明祭）の時期・地域・呼称・供え物等は、沖縄県公文書館の説明に基づく公的事実として扱っています。首里近辺での「ウシーミー」という呼称、沖縄本島の一部や宮古・八重山で十六日祭がより盛んな地域があることも、同資料に基づきます。ご家庭の呼び方・手順は地域や家庭によって異なることがあるため、「○○さんの経験」として、公的事実とは分けて受け止めてください。「沖縄では全部同じ」と一般化しないようご配慮ください。</p>
                 <p className="text-xs text-gray-500 mt-1">※ 祖先供養への向き合い方には個人差があります。シーミーへ参加した経験がない、参加しない、家族構成が複雑等のお子さんもいることを想定し、「参加して当然」「祖先を敬って当然」という前提を置かない設計にしています。</p>
@@ -615,7 +615,7 @@
                 </p>
               </div>
               <div className="mb-4">
-                <p className="font-bold text-sm mb-1">2. 知念おじぃさんに教わった、シーミーの意味</p>
+                <p className="font-bold text-sm mb-1">2. 長嶺おじぃさんに教わった、シーミーの意味</p>
                 <p className="text-sm border border-gray-400 rounded p-2 min-h-[2.5rem]">シーミー（清明祭）は、旧暦3月上旬ごろ、門中（一族）が集まって行う祖先供養の行事。首里近辺では「ウシーミー」とも呼ばれる。ウサンミ（重箱料理）を供え、ウサンデー（皆でいただくこと）をする。</p>
               </div>
               <div className="mb-4">

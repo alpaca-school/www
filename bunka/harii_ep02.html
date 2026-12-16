@@ -124,7 +124,7 @@
             name: "ガンジュー", color: "green", emoji: "😴", img: "../img/characters/ganjuu.png",
             guess: "昔から全部同じ呼び方だった",
             line: "えっと…昔も今も、沖縄じゅうで同じ呼び方だったと思います…",
-            gag: "（ガンジュー、資料を読みかけたまま本気のいびき→知念おじぃさんに肩を叩かれてハッと飛び起きる）"
+            gag: "（ガンジュー、資料を読みかけたまま本気のいびき→長嶺おじぃさんに肩を叩かれてハッと飛び起きる）"
           },
           kaa: {
             name: "カーギー", color: "purple", emoji: "💁‍♀️", img: "../img/characters/carggy.png",
@@ -138,7 +138,7 @@
 
         // 4メンター。MI8の担当と智徳体感の教育観を混同しない
         const MENTORS = {
-          chinen: { name: "知念おじぃさん", role: "智（論理・言語）", color: "amber", emoji: "🧓" },
+          chinen: { name: "長嶺おじぃさん", role: "智（論理・言語）", color: "amber", emoji: "🧓" },
           tokue: { name: "仲程のヨシおばぁさん", role: "徳（対人・内省）", color: "rose", emoji: "👵" },
           rikiya: { name: "力也おじぃさん", role: "体（音楽・運動）", color: "teal", emoji: "🧓" },
           shizu: { name: "マタグワァのシズおばぁさん", role: "感（視覚空間・博物学）", color: "indigo", emoji: "👵" }
@@ -301,7 +301,7 @@
               {!guess && <p className="text-center text-sm text-blue-500">↑ どれか1つを選ぶと、次に進めるよ</p>}
               {guess && guess !== "none" && (
                 <div className="bg-gray-100 rounded-lg p-4 text-sm text-gray-600 text-center">
-                  <p>どのアルパカも、根拠や大切な条件を見落としているみたい。知念おじぃさんに聞いてみよう。</p>
+                  <p>どのアルパカも、根拠や大切な条件を見落としているみたい。長嶺おじぃさんに聞いてみよう。</p>
                 </div>
               )}
               {guess === "none" && (
@@ -316,7 +316,7 @@
             <div className="space-y-6">
               <div className="text-center">
                 <div className="text-5xl mb-4">🧓</div>
-                <h2 className="text-xl font-bold text-amber-600">知念おじぃさんが教えてくれた</h2>
+                <h2 className="text-xl font-bold text-amber-600">長嶺おじぃさんが教えてくれた</h2>
               </div>
               <div className={`rounded-lg p-4 space-y-2 ${COLOR_MAP.amber.bg}`}>
                 <div className="flex items-center gap-3 mb-1">

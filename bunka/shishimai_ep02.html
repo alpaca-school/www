@@ -137,7 +137,7 @@
 
         // 4メンター（おじぃさん・おばぁさん）。多重知能8分類を2つずつ担当する「知能の窓」シリーズの案内役
         const MENTORS = {
-          chinen: { name: "知念おじぃさん", role: "智（論理・言語）", color: "amber", emoji: "🧓" },
+          chinen: { name: "長嶺おじぃさん", role: "智（論理・言語）", color: "amber", emoji: "🧓" },
           tokue: { name: "仲程のヨシおばぁさん", role: "徳（対人・内省）", color: "rose", emoji: "👵" },
           rikiya: { name: "力也おじぃさん", role: "体（音楽・運動）", color: "teal", emoji: "🧓" },
           misaki: { name: "マタグワァのシズおばぁさん", role: "感（視覚空間・博物学）", color: "indigo", emoji: "👵" }
@@ -304,7 +304,7 @@
             <div className="space-y-6">
               <div className="text-center">
                 <div className="text-5xl mb-4">🧓</div>
-                <h2 className="text-xl font-bold text-amber-600">知念おじぃさんが教えてくれた</h2>
+                <h2 className="text-xl font-bold text-amber-600">長嶺おじぃさんが教えてくれた</h2>
               </div>
               <div className={`rounded-lg p-4 space-y-2 ${COLOR_MAP.amber.bg}`}>
                 <div className="flex items-center gap-3 mb-1">
@@ -374,7 +374,7 @@
                 <h2 className="text-2xl font-bold text-teal-600">ふりかえり</h2>
               </div>
               <div className="bg-teal-50 rounded-lg p-6">
-                <p className="font-medium text-teal-800 mb-3">✏️ 知念おじぃさんの「<ruby>旧暦<rt>きゅうれき</rt></ruby>と新暦は違う」という考え方、自分でも使えそうだと思った？</p>
+                <p className="font-medium text-teal-800 mb-3">✏️ 長嶺おじぃさんの「<ruby>旧暦<rt>きゅうれき</rt></ruby>と新暦は違う」という考え方、自分でも使えそうだと思った？</p>
                 <div className="flex flex-wrap gap-2">
                   {["はい", "いいえ", "わからない"].map((opt) => (
                     <button
@@ -412,7 +412,7 @@
               </div>
               <div className="bg-orange-50 rounded-lg p-4">
                 <p className="text-xs font-bold text-orange-700 mb-2">🧑‍🎓 児童生徒のみなさんへ</p>
-                <p className="text-sm text-gray-700">きょうは、獅子舞がいつ行われるのか、旧暦と新暦のちがいを考えたね。知念おじぃさんが教えてくれた「旧暦と新暦は別のこよみ」という考え方、家の行事を聞くときにも使ってみよう。</p>
+                <p className="text-sm text-gray-700">きょうは、獅子舞がいつ行われるのか、旧暦と新暦のちがいを考えたね。長嶺おじぃさんが教えてくれた「旧暦と新暦は別のこよみ」という考え方、家の行事を聞くときにも使ってみよう。</p>
               </div>
               <div className="bg-yellow-50 rounded-lg p-4">
                 <p className="text-xs font-bold text-yellow-800 mb-2">👪 保護者・支援者の方へ（学習指導要領との対応）</p>
@@ -420,7 +420,7 @@
                   <li><strong>国語（3年〜）</strong>：「<ruby>旧暦<rt>きゅうれき</rt></ruby>」「新暦」など耳慣れない語彙の意味を文脈から読み取り、説明する力</li>
                   <li><strong>社会（3〜4年）</strong>：地域による年中行事・伝統文化の違いを知る</li>
                 </ul>
-                <p className="text-xs text-gray-500 mt-2">※ この教材は「知能の窓」シリーズの<ruby>獅子舞<rt>ししまい</rt></ruby>版 ep2です。紅芋シリーズと同じ「8つの学びルート」の考え方に基づき、1つのテーマ（<ruby>獅子舞<rt>ししまい</rt></ruby>）を8つの学びルート（論理・数学／言語／音楽／身体運動／博物学／視覚空間／内省／対人）から順番に描く構成を予定しています。今回は「言語」の窓から、知念おじぃさんが<ruby>旧暦<rt>きゅうれき</rt></ruby>・新暦の違いと地域差を教える回でした。</p>
+                <p className="text-xs text-gray-500 mt-2">※ この教材は「知能の窓」シリーズの<ruby>獅子舞<rt>ししまい</rt></ruby>版 ep2です。紅芋シリーズと同じ「8つの学びルート」の考え方に基づき、1つのテーマ（<ruby>獅子舞<rt>ししまい</rt></ruby>）を8つの学びルート（論理・数学／言語／音楽／身体運動／博物学／視覚空間／内省／対人）から順番に描く構成を予定しています。今回は「言語」の窓から、長嶺おじぃさんが<ruby>旧暦<rt>きゅうれき</rt></ruby>・新暦の違いと地域差を教える回でした。</p>
                 <p className="text-xs text-gray-500 mt-1">※ 4アルパカ（ハーリー・サラバンジ・ガンジュー・カーギー）は、「困りごとを持ち込む役」として登場します。3人の予想はランダムに選ばれ、いずれも正解ではありません。「自分たちだけで焦って答えようとすると間違えやすい」「専門家（メンター）に教わって、言葉の意味から確かめると解ける」という体験そのものが、この教材のねらいです。</p>
                 <p className="text-xs text-gray-500 mt-1">※ 本文中の年中行事・時期に関する記述は「〜と伝えられています」という一般に知られる範囲の紹介であり、地域や年によって異なる場合があります。</p>
               </div>
@@ -497,7 +497,7 @@
                 </p>
               </div>
               <div className="mb-4">
-                <p className="font-bold text-sm mb-1">2. 知念おじぃさんに教わって、実際に確かめた答え</p>
+                <p className="font-bold text-sm mb-1">2. 長嶺おじぃさんに教わって、実際に確かめた答え</p>
                 <p className="text-sm border border-gray-400 rounded p-2 min-h-[2.5rem]"><ruby>玉城<rt>たまぐすく</rt></ruby>の<ruby>獅子舞<rt>ししまい</rt></ruby>は<ruby>旧暦<rt>きゅうれき</rt></ruby>8月15日（<ruby>旧暦<rt>きゅうれき</rt></ruby>と新暦は同じ日とは限らず、地域によっても時期が異なる）。</p>
               </div>
               <div className="mb-4">

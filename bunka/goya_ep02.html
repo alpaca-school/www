@@ -121,7 +121,7 @@
           gan: {
             name: "ガンジュー", color: "green", emoji: "😴", img: "../img/characters/ganjuu.png",
             claim: "えっと…チャンプルーに入ってる野菜、だったような…名前は忘れちゃいました…",
-            gag: "（ガンジュー、ゴーヤーを持ったまま本気のいびき→知念おじぃさんに肩を叩かれてハッと飛び起きる）"
+            gag: "（ガンジュー、ゴーヤーを持ったまま本気のいびき→長嶺おじぃさんに肩を叩かれてハッと飛び起きる）"
           },
           kaa: {
             name: "カーギー", color: "purple", emoji: "💁‍♀️", img: "../img/characters/carggy.png",
@@ -133,7 +133,7 @@
 
         // 4メンター（おじぃさん・おばぁさん）。多重知能8分類を2つずつ担当する「知能の窓」シリーズの案内役
         const MENTORS = {
-          chinen: { name: "知念おじぃさん", role: "智（論理・言語）", color: "amber", emoji: "🧓" },
+          chinen: { name: "長嶺おじぃさん", role: "智（論理・言語）", color: "amber", emoji: "🧓" },
           tokue: { name: "仲程のヨシおばぁさん", role: "徳（対人・内省）", color: "rose", emoji: "👵" },
           rikiya: { name: "力也おじぃさん", role: "体（音楽・運動）", color: "teal", emoji: "🧓" },
           misaki: { name: "マタグワァのシズおばぁさん", role: "感（視覚空間・博物学）", color: "indigo", emoji: "👵" }
@@ -325,7 +325,7 @@
             <div className="space-y-6">
               <div className="text-center">
                 <div className="text-5xl mb-4">🧓</div>
-                <h2 className="text-xl font-bold text-amber-600">知念おじぃさんが教えてくれた</h2>
+                <h2 className="text-xl font-bold text-amber-600">長嶺おじぃさんが教えてくれた</h2>
               </div>
               <div className={`rounded-lg p-4 space-y-2 ${COLOR_MAP.amber.bg}`}>
                 <div className="flex items-center gap-3 mb-1">
@@ -415,7 +415,7 @@
                 <h2 className="text-2xl font-bold text-teal-600">ふりかえり</h2>
               </div>
               <div className="bg-teal-50 rounded-lg p-6">
-                <p className="font-medium text-teal-800 mb-3">✏️ 知念おじぃさんの「名前・見た目・味・沖縄との関係」の4つ、自分でも説明に使えそうだと思った？</p>
+                <p className="font-medium text-teal-800 mb-3">✏️ 長嶺おじぃさんの「名前・見た目・味・沖縄との関係」の4つ、自分でも説明に使えそうだと思った？</p>
                 <div className="flex flex-wrap gap-2">
                   {["はい", "いいえ", "わからない"].map((opt) => (
                     <button
@@ -454,7 +454,7 @@
               </div>
               <div className="bg-orange-50 rounded-lg p-4">
                 <p className="text-xs font-bold text-orange-700 mb-2">🧑‍🎓 児童生徒のみなさんへ</p>
-                <p className="text-sm text-gray-700">きょうは、ゴーヤーという野菜を、知らない人にも伝わるように「名前」「見た目」「味」「沖縄との関係」の4つの要素で説明することを考えたね。知念おじぃさんが教えてくれた、この4つのバランス、他の物を説明するときにも使ってみよう。</p>
+                <p className="text-sm text-gray-700">きょうは、ゴーヤーという野菜を、知らない人にも伝わるように「名前」「見た目」「味」「沖縄との関係」の4つの要素で説明することを考えたね。長嶺おじぃさんが教えてくれた、この4つのバランス、他の物を説明するときにも使ってみよう。</p>
               </div>
               <div className="bg-yellow-50 rounded-lg p-4">
                 <p className="text-xs font-bold text-yellow-800 mb-2">👪 保護者・支援者の方へ（学習指導要領との対応）</p>
@@ -462,7 +462,7 @@
                   <li><strong>国語（3〜6年）</strong>：相手や目的に応じて分かりやすく説明する力、必要な事柄を選んで話す・書く力</li>
                   <li><strong>社会・総合的な学習の時間</strong>：地域の農業・郷土文化の題材</li>
                 </ul>
-                <p className="text-xs text-gray-500 mt-2">※ この教材は「知能の窓」シリーズのゴーヤー版 ep2です。紅芋・獅子舞・台風シリーズと同じ「8つの学びルート」の考え方に基づき、1つのテーマ（ゴーヤー）を8つの学びルート（論理・数学／言語／音楽／身体運動／博物学／視覚空間／内省／対人）から順番に描く構成です。今回は「言語・語学」の窓から、知念おじぃさんがことばで説明する力を教える回でした。</p>
+                <p className="text-xs text-gray-500 mt-2">※ この教材は「知能の窓」シリーズのゴーヤー版 ep2です。紅芋・獅子舞・台風シリーズと同じ「8つの学びルート」の考え方に基づき、1つのテーマ（ゴーヤー）を8つの学びルート（論理・数学／言語／音楽／身体運動／博物学／視覚空間／内省／対人）から順番に描く構成です。今回は「言語・語学」の窓から、長嶺おじぃさんがことばで説明する力を教える回でした。</p>
                 <p className="text-xs text-gray-500 mt-1">※ 4アルパカ（ハーリー・サラバンジ・ガンジュー・カーギー）は、「困りごとを持ち込む役」として登場します。3人の説明はランダムに選ばれ、いずれも「名前・見た目・味・沖縄との関係」のどれか1つ以上が欠けています。「自分だけで焦って説明すると偏りやすい」「専門家（メンター）に教わって、要素をそろえて話すと伝わる」という体験そのものが、この教材のねらいです。</p>
                 <p className="text-xs text-gray-500 mt-1">※ ゴーヤー（にがうり）は沖縄の主要な野菜の一つとして知られ、琉球王朝時代から食されてきたと紹介されています。この教材では、その事実の範囲にとどめ、「ゴーヤー」という名前の由来については断定していません。</p>
                 <p className="text-xs text-gray-500 mt-1">※ 次の行動：家族に「ゴーヤーを一言で説明すると？」と聞いて、自分の説明と比べてみましょう。</p>
@@ -550,7 +550,7 @@
                 </p>
               </div>
               <div className="mb-4">
-                <p className="font-bold text-sm mb-1">2. 知念おじぃさんに教わった、伝わる説明</p>
+                <p className="font-bold text-sm mb-1">2. 長嶺おじぃさんに教わった、伝わる説明</p>
                 <p className="text-sm border border-gray-400 rounded p-2 min-h-[2.5rem]">ゴーヤー（にがうり）は、緑色でイボイボの実がなる野菜。独特の苦味があって、チャンプルーなど沖縄の料理によく使われる。「名前」「見た目」「味」「沖縄との関係」の4つがそろうと伝わりやすい。</p>
               </div>
               <div className="mb-4">
