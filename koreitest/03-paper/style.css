@@ -1,0 +1,25 @@
+:root{color-scheme:light;--ink:#18302f;--green:#195a53;--border:#90a6a2}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f7f6;color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+main{max-width:790px;margin:auto;padding:1rem}
+h1{font-size:clamp(1.5rem,5vw,2rem);margin:.2rem 0 .4rem}
+h2{font-size:1.24rem;margin:1rem 0 .55rem}p{margin:.45rem 0 .8rem}
+.badge{display:inline-block;border-radius:.4rem;background:#dcece9;padding:.12rem .55rem;font-size:.92rem;font-weight:700}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;margin:.75rem 0}
+button,.actions a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem .75rem;border:1px solid transparent;border-radius:.45rem;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;background:var(--green);color:#fff}
+button.secondary{background:#fff;color:#19544d;border-color:var(--border)}
+button:disabled{opacity:.6;cursor:default}
+.paper-frame{overflow:hidden;background:#fff;border:1px solid var(--border);border-radius:.35rem}
+.paper{position:relative;width:100%}.paper img{display:block;width:100%;height:auto}
+.paper .hot{position:absolute;display:block;padding:0 2px;min-height:0;border:1px solid #1d7c69;background:#e6f8f1ed;color:#123e36;border-radius:3px;font:700 clamp(7px,1.8vw,13px)/1.05 system-ui,sans-serif;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:left}
+.paper .hot.mark{background:#e6f8f1a3;padding:0;text-align:center}
+fieldset{min-inline-size:0;border:1px solid var(--border);border-radius:.5rem;background:#fff;margin:.75rem 0;padding:.7rem .8rem .85rem}
+legend{font-weight:700;padding:0 .35rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.wide{grid-column:1/-1}
+label{display:block;min-width:0;font-weight:600}
+input,select,textarea,output{display:block;margin-top:.25rem;width:100%;min-width:0;min-height:44px;border:1px solid #7d928d;border-radius:.35rem;background:#fff;color:var(--ink);font:400 16px/1.35 system-ui,sans-serif;padding:.55rem}
+input[type=date]{max-width:100%;-webkit-appearance:none;appearance:none;text-align:left}
+output{background:#edf6f4;display:flex;align-items:center}textarea{resize:vertical}
+:focus-visible{outline:3px solid #005fda;outline-offset:2px}
+a{color:#19544d}.fine{font-size:.94rem}[hidden]{display:none!important}
+#status.error{color:#8b241c;font-weight:650}
+@media(max-width:480px){main{padding:.75rem}.grid{grid-template-columns:1fr}}
