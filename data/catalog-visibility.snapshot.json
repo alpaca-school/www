@@ -93,7 +93,7 @@
     {
       "entity_type": "theme",
       "entity_id": "hinukan",
-      "visible": true,
+      "visible": false,
       "updated_at": "2026-09-03"
     },
     {
@@ -159,132 +159,6 @@
     {
       "entity_type": "material",
       "entity_id": "shishimai-ep10",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "beniimo-ep9",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "beniimo-ep4",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "beniimo-ep5",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "beniimo-ep6",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "beniimo-ep7",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "beniimo-ep8",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "beniimo-ep3",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "beniimo-ep2",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "beniimo-ep1",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "typhoon",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "water-filter",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shisa",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "mi-shindan",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "kyoudo-douga",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "yumetsumugi",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "furima-zine",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "chaganju",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "syouhin-kaihatsu",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "cafe-ojt",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "web-hosa",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "b2b-project",
       "visible": true,
       "updated_at": "2026-09-03"
     },
@@ -566,438 +440,6 @@
     },
     {
       "entity_type": "material",
-      "entity_id": "yachimun-ep01",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "yachimun-ep02",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "yachimun-ep03",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "yachimun-ep04",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "yachimun-ep05",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "yachimun-ep06",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "yachimun-ep07",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "yachimun-ep08",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "yachimun-ep09",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiimi-ep01",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiimi-ep02",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiimi-ep03",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiimi-ep04",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiimi-ep05",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiimi-ep06",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiimi-ep07",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiimi-ep08",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiimi-ep09",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiokawa-ep01",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiokawa-ep02",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiokawa-ep03",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiokawa-ep04",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiokawa-ep05",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiokawa-ep06",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiokawa-ep07",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiokawa-ep08",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shiokawa-ep09",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "ishiganto-ep01",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "ishiganto-ep02",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "ishiganto-ep03",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "ishiganto-ep04",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "ishiganto-ep05",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "ishiganto-ep06",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "ishiganto-ep07",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "ishiganto-ep08",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "ishiganto-ep09",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "hinukan-ep01",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "hinukan-ep02",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "hinukan-ep03",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "hinukan-ep04",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "hinukan-ep05",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "hinukan-ep06",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "hinukan-ep07",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "hinukan-ep08",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "hinukan-ep09",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shioya-ungami-ep01",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shioya-ungami-ep02",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shioya-ungami-ep03",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shioya-ungami-ep04",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shioya-ungami-ep05",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shioya-ungami-ep06",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shioya-ungami-ep07",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shioya-ungami-ep08",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "shioya-ungami-ep09",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "harii-ep01",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "harii-ep02",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "harii-ep03",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "harii-ep04",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "harii-ep05",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "harii-ep06",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "harii-ep07",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "harii-ep08",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "harii-ep09",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "kyuubon-ep01",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "kyuubon-ep02",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "kyuubon-ep03",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "kyuubon-ep04",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "kyuubon-ep05",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "kyuubon-ep06",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "kyuubon-ep07",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "kyuubon-ep08",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
-      "entity_id": "kyuubon-ep09",
-      "visible": true,
-      "updated_at": "2026-09-03"
-    },
-    {
-      "entity_type": "material",
       "entity_id": "muchi-ep01",
       "visible": true,
       "updated_at": "2026-09-03"
@@ -1051,10 +493,664 @@
       "updated_at": "2026-09-03"
     },
     {
+      "entity_type": "theme",
+      "entity_id": "hinukan-v2",
+      "visible": true,
+      "updated_at": "2026-09-14"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-v2-ep01",
+      "visible": true,
+      "updated_at": "2026-09-14"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-v2-ep02",
+      "visible": true,
+      "updated_at": "2026-09-14"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-v2-ep03",
+      "visible": true,
+      "updated_at": "2026-09-14"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-v2-ep04",
+      "visible": true,
+      "updated_at": "2026-09-14"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-v2-ep05",
+      "visible": true,
+      "updated_at": "2026-09-14"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-v2-ep06",
+      "visible": true,
+      "updated_at": "2026-09-14"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-v2-ep07",
+      "visible": true,
+      "updated_at": "2026-09-14"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-v2-ep08",
+      "visible": true,
+      "updated_at": "2026-09-14"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-v2-ep09",
+      "visible": true,
+      "updated_at": "2026-09-14"
+    },
+    {
+      "entity_type": "theme",
+      "entity_id": "social-participation",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "beniimo-ep9",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "beniimo-ep4",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "beniimo-ep5",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "beniimo-ep6",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "beniimo-ep7",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "beniimo-ep8",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "beniimo-ep3",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "beniimo-ep2",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "beniimo-ep1",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "typhoon",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "water-filter",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shisa",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "mi-shindan",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "kyoudo-douga",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "yumetsumugi",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "furima-zine",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "chaganju",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "syouhin-kaihatsu",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "cafe-ojt",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "web-hosa",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "b2b-project",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "yachimun-ep01",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "yachimun-ep02",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "yachimun-ep03",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "yachimun-ep04",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "yachimun-ep05",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "yachimun-ep06",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "yachimun-ep07",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "yachimun-ep08",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "yachimun-ep09",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiimi-ep01",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiimi-ep02",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiimi-ep03",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiimi-ep04",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiimi-ep05",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiimi-ep06",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiimi-ep07",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiimi-ep08",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiimi-ep09",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiokawa-ep01",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiokawa-ep02",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiokawa-ep03",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiokawa-ep04",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiokawa-ep05",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiokawa-ep06",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiokawa-ep07",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiokawa-ep08",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shiokawa-ep09",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "ishiganto-ep01",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "ishiganto-ep02",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "ishiganto-ep03",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "ishiganto-ep04",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "ishiganto-ep05",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "ishiganto-ep06",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "ishiganto-ep07",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "ishiganto-ep08",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "ishiganto-ep09",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-ep01",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-ep02",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-ep03",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-ep04",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-ep05",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-ep06",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-ep07",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-ep08",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "hinukan-ep09",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shioya-ungami-ep01",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shioya-ungami-ep02",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shioya-ungami-ep03",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shioya-ungami-ep04",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shioya-ungami-ep05",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shioya-ungami-ep06",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shioya-ungami-ep07",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shioya-ungami-ep08",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "shioya-ungami-ep09",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "harii-ep01",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "harii-ep02",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "harii-ep03",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "harii-ep04",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "harii-ep05",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "harii-ep06",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "harii-ep07",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "harii-ep08",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "harii-ep09",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "kyuubon-ep01",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "kyuubon-ep02",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "kyuubon-ep03",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "kyuubon-ep04",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "kyuubon-ep05",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "kyuubon-ep06",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "kyuubon-ep07",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "kyuubon-ep08",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "kyuubon-ep09",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "social-bungei-lesson1",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "social-bungei-lesson2",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "social-bungei-lesson3",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "social-bungei-lesson4",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
+      "entity_type": "material",
+      "entity_id": "social-bungei-lesson5",
+      "visible": true,
+      "updated_at": "2026-12-28"
+    },
+    {
       "entity_type": "material",
       "entity_id": "tsuki-no-mado",
       "visible": true,
-      "updated_at": "2026-09-03"
+      "updated_at": "2026-12-28"
     }
   ]
 }
